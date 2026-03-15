@@ -1,0 +1,18 @@
+training:
+  epochs: 10
+  batch_size: 64
+  learning_rate: 0.001
+  device: "mps" # "cuda" or "cpu"
+
+model:
+  algebra: "cl2" # Corresponds to Cl(2,0) for 2D images
+  patch_size: 2
+  hidden_dim: 128
+  num_layers: 3
+
+evaluation:
+  # Angles in degrees for rotation test
+  rotation_angles: [0, 15, 30, 45, 60, 75, 90]
+
+paths:
+  checkpoint_dir: "checkpoints"
